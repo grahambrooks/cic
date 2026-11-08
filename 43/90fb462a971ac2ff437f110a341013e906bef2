@@ -1,0 +1,21 @@
+.github/workflows/ci.yml
+  s_0ae1232c6addb0::t_2d4a23847729bb 5
+README.md
+  s_0ae1232c6addb0::t_1d6f20fe2296d3 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4390fb462a971ac2ff437f110a341013e906bef2",
+  "prompts": {},
+  "sessions": {
+    "s_0ae1232c6addb0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_0ae1232c6addb0",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
