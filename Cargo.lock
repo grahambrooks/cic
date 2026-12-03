@@ -279,7 +279,7 @@ dependencies = [
 
 [[package]]
 name = "cic"
-version = "2026.11.3"
+version = "2026.12.3"
 dependencies = [
  "anyhow",
  "async-trait",
